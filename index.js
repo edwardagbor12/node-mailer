@@ -7,22 +7,11 @@ const app = express();
 
 app.use(express.json());
 
-const users=[
-  {
-name:"Edward",
-  post:"Developer"
-  },
-  {
-name:"Alice",
-  post:"Designer"
-  },
-  
-]
-app.get('/post', (req, res) => {
-  res.json(users);
-})
 
-app.post("/",userRoute)
+
+app.use("/send",userRoute);
+
+app.use("varify",userRoute);
 
 app.listen(PORT, ()=>{
   console.log(`Server is running on port ${PORT}`);

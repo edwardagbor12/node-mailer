@@ -6,4 +6,5 @@ const emailValidtion =require('../src/middleware/user.middelware')
 
 Route.post("/email",emailValidtion);
 
+
 module.exports = Route

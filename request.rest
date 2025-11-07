@@ -2,9 +2,17 @@ GET http://localhost:5000/post
 
 ###
 
-post http://localhost:5000/email
+post http://localhost:5000/send/email
 Content-Type: application/json
 
 {
-    "email":""
+    "email":"edwardagbor237@gmail.com"
+}
+
+###
+
+GET http://localhost:5000/verify/token
+
+{
+    "userToken":"123456"
 }
